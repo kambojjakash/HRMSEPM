@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="1" ignored="4" total="7" passed="0" failed="1" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-15T16:10:07 IST" name="Default suite" finished-at="2026-05-15T16:13:21 IST" duration-ms="194580">
+    <groups>
+      <group name="managergroup">
+        <method signature="FeedbackPageTest.fill_Self_Feedback_Request_Form()[pri:4, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" name="fill_Self_Feedback_Request_Form" class="com.cubiclogics.testcases.FeedbackPageTest"/>
+        <method signature="FeedbackPageTest.fill_Feedback_Form_By_User()[pri:5, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" name="fill_Feedback_Form_By_User" class="com.cubiclogics.testcases.FeedbackPageTest"/>
+      </group> <!-- managergroup -->
+    </groups>
+    <test started-at="2026-05-15T16:10:07 IST" name="Default test" finished-at="2026-05-15T16:13:21 IST" duration-ms="194580">
+      <class name="com.cubiclogics.testcases.FeedbackPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" started-at="2026-05-15T16:10:07 IST" name="setUp" finished-at="2026-05-15T16:10:56 IST" duration-ms="49788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="launchForManager()[pri:0, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" started-at="2026-05-15T16:10:57 IST" name="launchForManager" finished-at="2026-05-15T16:11:33 IST" duration-ms="36173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchForManager -->
+        <test-method is-config="true" signature="launchUser()[pri:0, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" started-at="2026-05-15T16:11:33 IST" name="launchUser" finished-at="2026-05-15T16:12:15 IST" duration-ms="41862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchUser -->
+        <test-method retried="true" signature="fill_Self_Feedback_Request_Form()[pri:4, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" started-at="2026-05-15T16:12:15 IST" name="fill_Self_Feedback_Request_Form" finished-at="2026-05-15T16:12:30 IST" duration-ms="15604" status="SKIP">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <button type="button" role="tab" aria-selected="false" id="Pivot286-Tab3" class="ms-Button ms-Button--action ms-Button--command ms-Pivot-link link-472" name="Feedback Request(s)" data-content="Feedback Request(s) xx" data-is-focusable="true" tabindex="-1">...</button> is not clickable at point (380, 392). Other element would receive the click: <div class="ms-Callout ms-Tooltip root-500 css-37" tabindex="-1" style="top: 387.814px; left: 236.25px; max-height: 497.186px;">...</div>
+  (Session info: chrome=148.0.7778.97)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e57b1c76f3621a8aa22356495d50e005, clickElement {id=f.B338140AA5128B87F29086A2EE13B622.d.4124353C88EC4839AC918B51333D3B56.e.1058}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.97, chrome: {chromedriverVersion: 148.0.7778.167 (65db666ac2c..., userDataDir: C:\Users\CUBICU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50828}, goog:processID: 48784, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50828/devtoo..., se:cdpVersion: 148.0.7778.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (e57b1c76f3621a8aa22356495d50e005)] -> xpath: //button[@name='Feedback Request(s)']]
+Session ID: e57b1c76f3621a8aa22356495d50e005]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="button" role="tab" aria-selected="false" id="Pivot286-Tab3" class="ms-Button ms-Button--action ms-Button--command ms-Pivot-link link-472" name="Feedback Request(s)" data-content="Feedback Request(s) xx" data-is-focusable="true" tabindex="-1">...</button> is not clickable at point (380, 392). Other element would receive the click: <div class="ms-Callout ms-Tooltip root-500 css-37" tabindex="-1" style="top: 387.814px; left: 236.25px; max-height: 497.186px;">...</div>
+  (Session info: chrome=148.0.7778.97)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e57b1c76f3621a8aa22356495d50e005, clickElement {id=f.B338140AA5128B87F29086A2EE13B622.d.4124353C88EC4839AC918B51333D3B56.e.1058}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.97, chrome: {chromedriverVersion: 148.0.7778.167 (65db666ac2c..., userDataDir: C:\Users\CUBICU~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50828}, goog:processID: 48784, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50828/devtoo..., se:cdpVersion: 148.0.7778.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (e57b1c76f3621a8aa22356495d50e005)] -> xpath: //button[@name='Feedback Request(s)']]
+Session ID: e57b1c76f3621a8aa22356495d50e005
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy14.click(Unknown Source)
+at com.pageobjects.FeedbackPageObject.clickFeedbackRequestTab(FeedbackPageObject.java:85)
+at com.cubiclogics.testcases.FeedbackPageTest.fill_Self_Feedback_Request_Form(FeedbackPageTest.java:335)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fill_Self_Feedback_Request_Form -->
+        <test-method is-config="true" signature="setupSoftAssert()[pri:0, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" started-at="2026-05-15T16:12:15 IST" name="setupSoftAssert" finished-at="2026-05-15T16:12:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupSoftAssert -->
+        <test-method signature="fill_Self_Feedback_Request_Form()[pri:4, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" started-at="2026-05-15T16:12:30 IST" name="fill_Self_Feedback_Request_Form" finished-at="2026-05-15T16:13:21 IST" duration-ms="50921" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Feedback request should be sent successfully expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Feedback request should be sent successfully expected [true] but found [false]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at com.cubiclogics.testcases.FeedbackPageTest.fill_Self_Feedback_Request_Form(FeedbackPageTest.java:350)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fill_Self_Feedback_Request_Form -->
+        <test-method is-config="true" signature="setupSoftAssert()[pri:0, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" started-at="2026-05-15T16:12:30 IST" name="setupSoftAssert" finished-at="2026-05-15T16:12:30 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupSoftAssert -->
+        <test-method signature="fill_Feedback_Form_By_User()[pri:5, instance:com.cubiclogics.testcases.FeedbackPageTest@70325e14]" started-at="2026-05-15T16:13:21 IST" name="fill_Feedback_Form_By_User" finished-at="2026-05-15T16:13:21 IST" depends-on-methods="com.cubiclogics.testcases.FeedbackPageTest.fill_Self_Feedback_Request_Form" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method com.cubiclogics.testcases.FeedbackPageTest.fill_Feedback_Form_By_User() on instance com.cubiclogics.testcases.FeedbackPageTest@70325e14 depends on not successfully finished methods 
+[com.cubiclogics.testcases.FeedbackPageTest.fill_Self_Feedback_Request_Form() on instance com.cubiclogics.testcases.FeedbackPageTest@70325e14]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method com.cubiclogics.testcases.FeedbackPageTest.fill_Feedback_Form_By_User() on instance com.cubiclogics.testcases.FeedbackPageTest@70325e14 depends on not successfully finished methods 
+[com.cubiclogics.testcases.FeedbackPageTest.fill_Self_Feedback_Request_Form() on instance com.cubiclogics.testcases.FeedbackPageTest@70325e14]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fill_Feedback_Form_By_User -->
+      </class> <!-- com.cubiclogics.testcases.FeedbackPageTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

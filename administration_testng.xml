@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="AdministrationModule">
+
+  <test parallel="none" name="AdministrationModuleTest">
+    <classes>
+      <class name="com.cubiclogics.testcases.DepartmentsPageTest"/>
+      <class name="com.cubiclogics.testcases.KRAPageTest"/>
+      <class name="com.cubiclogics.testcases.LocationsPageTest"/>
+      <class name="com.cubiclogics.testcases.CategoryPageTest"/>
+      <class name="com.cubiclogics.testcases.OneOnOneTemplatePageTest"/>
+      <class name="com.cubiclogics.testcases.FeedbackTemplatePageTest"/>
+      <class name="com.cubiclogics.testcases.GoalsPageTest"/>
+      <class name="com.cubiclogics.testcases.CompetencySkillsPageTest"/>
+      <class name="com.cubiclogics.testcases.JobTitlesPageTest"/>
+    </classes>
+  </test> <!-- AdministrationModuleTest -->
+</suite> <!-- AdministrationModule -->

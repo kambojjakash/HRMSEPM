@@ -1,0 +1,95 @@
+{
+
+  "emails": [
+    "james@m365online.onmicrosoft.com",
+    "sachin@m365online.onmicrosoft.com",
+    "maya.jane@m365online.onmicrosoft.com",
+    "eden@m365online.onmicrosoft.com"
+  ],
+  
+  "createAppraisalForm": {
+    "appraisalCycleDuration": "Quarterly",
+    "appraisalCycleStartDate": "Current",
+    "appraisalCycleEndDate": "Auto",
+    "reviewStartDate": "Current",
+    "selfReviewDays": "7",
+    "appraiserReviewDays": "7",
+    "collaborationDays":"7",
+    "reviewConclusionDays":"7",
+    "recurrence": "false",
+    "rating": "true",
+    "weightage":"true",
+    "releaseByManager":"true",
+    "category":"true",
+    "calculationType":"Question",
+    "ratingType": "Rating Only",
+    "attachment": "true"
+  },
+
+  "employeeSelfReviewForm": {
+    "achievementText": "Exceeded quarterly targets",
+    "selfReflection": "Improved cross-team collaboration",
+    "actionPlan": "Focus on automation",
+    "summaryByEmployee": "Strong overall performance",
+    "signature": "John Doe",
+    "acceptTerms": true
+  },
+
+  "managerReviewForm": {
+    "managerRating": "4",
+    "managerComments": "Consistent performer",
+    "releaseRating": false,
+    "requestResubmission": false
+  },
+
+  "additionalReviewerForm": {
+    "reviewerName": "Chris Lynn",
+    "weightage": 30
+  },
+  
+  "KRAModuleSection":{
+  "achievements": "true",
+  "selfReflections": "true",
+  "employeesActionPlan": "true",
+  "summaryByEmployee": "true",
+  "summaryByAppraiser": "true",
+  "agreedUponGoals": "true",
+  "category": true,
+  "weightage": true,
+  "kraDescription": true,
+  "target": true,
+  "achieved": true,
+  "makeAllKraMandatory": false,
+  "disableAttachment": false
+},
+
+  "modules": {
+    "kras": true,
+    "goals": true,
+    "competencyAndSkills": true,
+    "feedback360": true,
+    "additionalReviews": true,
+    "pip": true,
+    "intruction": true,
+    "praise": true,
+    "oneOnOne": true,
+    "performanceBonus": true
+  },
+  
+  "User":{
+  "externalManagerEmail":"false",
+  "weightage":"50"
+  },
+  
+  "others":{
+   "additionalReview":true,
+  "overAllRating":"Absolute average rating",
+  "calculationRating":"question",
+  "maxRating": "5"
+  }
+  
+  
+  
+}
+
+}

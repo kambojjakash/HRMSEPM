@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Failed suite [AdministrationModule]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="AdministrationModuleTest(failed)">
+    <classes>
+      <class name="com.cubiclogics.testcases.KRAPageTest">
+        <methods>
+          <include name="edit_KRA_Validate"/>
+          <include name="tearDown"/>
+          <include name="setupSoftAssert"/>
+          <include name="Browser_Launch_And_Login"/>
+        </methods>
+      </class> <!-- com.cubiclogics.testcases.KRAPageTest -->
+      <class name="com.cubiclogics.testcases.GoalsPageTest">
+        <methods>
+          <include name="Browser_Launch_And_Login"/>
+          <include name="tearDown"/>
+          <include name="setupSoftAssert"/>
+          <include name="add_And_Edit_Goals_And_Validate" invocation-numbers="2 3 6 7"/>
+        </methods>
+      </class> <!-- com.cubiclogics.testcases.GoalsPageTest -->
+      <class name="com.cubiclogics.testcases.DepartmentsPageTest">
+        <methods>
+          <include name="fill_Department_Validate_In_DepartmentList" invocation-numbers="1"/>
+          <include name="tearDown"/>
+          <include name="setupSoftAssert"/>
+          <include name="Browser_Launch_And_Login"/>
+        </methods>
+      </class> <!-- com.cubiclogics.testcases.DepartmentsPageTest -->
+    </classes>
+  </test> <!-- AdministrationModuleTest(failed) -->
+</suite> <!-- Failed suite [AdministrationModule] -->

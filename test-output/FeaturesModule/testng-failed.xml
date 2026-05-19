@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [FeaturesModule]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="FeaturesTest(failed)">
+    <classes>
+      <class name="com.cubiclogics.testcases.RatingPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="setupSoftAssert"/>
+          <include name="testEditRatingForm"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.cubiclogics.testcases.RatingPageTest -->
+      <class name="com.cubiclogics.testcases.ModulesPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="tearDown2"/>
+          <include name="disable_AdditionalReviews_From_Settings_And_Validate"/>
+          <include name="setUp"/>
+          <include name="launchManager"/>
+          <include name="setupTest"/>
+          <include name="setupSoftAssert"/>
+          <include name="validate_Disabled_AdditionalReviews_At_Manager"/>
+        </methods>
+      </class> <!-- com.cubiclogics.testcases.ModulesPageTest -->
+      <class name="com.cubiclogics.testcases.KPICyclePageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="setupSoftAssert"/>
+          <include name="fill_KPICycle_Form_And_validate_Details_Persistance_On_EditPage"/>
+        </methods>
+      </class> <!-- com.cubiclogics.testcases.KPICyclePageTest -->
+    </classes>
+  </test> <!-- FeaturesTest(failed) -->
+</suite> <!-- Failed suite [FeaturesModule] -->

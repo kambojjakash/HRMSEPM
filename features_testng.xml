@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FeaturesModule">
+	<test parallel="none" name="FeaturesTest">
+		<classes>
+			<class name="com.cubiclogics.testcases.RatingPageTest" />
+			<class name="com.cubiclogics.testcases.ThreeSixtyRatingPageTest" />
+			<class name="com.cubiclogics.testcases.AppraisalPageTest" />
+			<class name="com.cubiclogics.testcases.KPICyclePageTest" />
+			<class name="com.cubiclogics.testcases.ModulesPageTest" />
+			<class name="com.cubiclogics.testcases.ShowTemplatePageTest" />
+		</classes>
+	</test> <!-- FeaturesTest -->
+</suite> <!-- FeaturesModule -->

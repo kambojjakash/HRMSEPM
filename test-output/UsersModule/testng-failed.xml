@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [UsersModule]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="UsersTest(failed)">
+    <classes>
+      <class name="com.cubiclogics.testcases.UserPageTest">
+        <methods>
+          <include name="quitDriver"/>
+          <include name="TC1001_add_User_Add_Validate_On_User_Detail_List"/>
+          <include name="Browser_Launch_And_Login"/>
+          <include name="setupSoftAssert"/>
+        </methods>
+      </class> <!-- com.cubiclogics.testcases.UserPageTest -->
+    </classes>
+  </test> <!-- UsersTest(failed) -->
+</suite> <!-- Failed suite [UsersModule] -->
